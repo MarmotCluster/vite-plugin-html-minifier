@@ -1,5 +1,3 @@
-// vite-plugin-html-minify.ts
-
 import { minify } from "html-minifier-terser";
 
 export interface HtmlMinifyOptions {
