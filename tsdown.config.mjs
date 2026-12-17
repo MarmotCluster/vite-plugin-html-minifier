@@ -1,10 +1,9 @@
 import { defineConfig } from "tsdown";
 import packageJson from "./package.json" with { type: "json" };
 
-const deps = packageJson.dependencies;
 const devDeps = packageJson.devDependencies;
 
-const externals = [...Object.keys(deps), ...Object.keys(devDeps), "vite"];
+const externals = [...Object.keys(devDeps), "vite"];
 
 export default defineConfig({
   clean: true,
